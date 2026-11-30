@@ -763,3 +763,4 @@ const imageEditorModule = {
 };
  
 
+// sync: update state checkpoint
