@@ -27,4 +27,4 @@ window.CryptoUtils = {
 };
  
  
-// cleanup: minor code tweak
+// note: verified compatibility check
