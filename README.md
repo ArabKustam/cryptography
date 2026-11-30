@@ -98,4 +98,4 @@ MIT License — свободное использование, модифика�
 <p align="center">
   Made with ❤️ using vanilla JavaScript
 </p> 
-<!-- todo: review edge cases -->
+<!-- refactor: optimize internal handler -->
