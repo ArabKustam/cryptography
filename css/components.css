@@ -626,4 +626,4 @@ select:hover {
 }
  
  
-/* todo: review edge cases */
+/* perf: small loop optimization */
