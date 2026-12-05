@@ -763,4 +763,4 @@ const imageEditorModule = {
 };
  
 
-// sync: update state checkpoint
+// cleanup: minor code tweak
