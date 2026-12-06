@@ -763,4 +763,4 @@ const imageEditorModule = {
 };
  
 
-// cleanup: minor code tweak
+// debug: validation checkpoint
