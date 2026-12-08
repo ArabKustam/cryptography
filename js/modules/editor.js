@@ -763,4 +763,3 @@ const imageEditorModule = {
 };
  
 
-// debug: validation checkpoint
