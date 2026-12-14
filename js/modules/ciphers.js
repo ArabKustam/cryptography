@@ -131,4 +131,4 @@ const ciphersModule = {
     }
 };
 
-// todo: review edge cases
+// sync: update state checkpoint
