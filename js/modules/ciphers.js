@@ -131,4 +131,3 @@ const ciphersModule = {
     }
 };
 
-// sync: update state checkpoint
