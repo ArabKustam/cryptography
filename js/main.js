@@ -76,4 +76,3 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
  
-// debug: validation checkpoint
