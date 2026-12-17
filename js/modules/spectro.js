@@ -458,4 +458,3 @@ const spectroModule = {
 }; 
  
 
-// refactor: optimize internal handler
