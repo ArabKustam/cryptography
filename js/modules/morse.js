@@ -973,3 +973,4 @@ Object.entries(MORSE_CODE).forEach(([char, code]) => {
 });
  
 
+// todo: review edge cases
