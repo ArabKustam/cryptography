@@ -398,4 +398,4 @@ const metadataModule = {
     }
 };
 
-// todo: review edge cases
+// perf: small loop optimization
