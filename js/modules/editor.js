@@ -761,5 +761,4 @@ const imageEditorModule = {
         return tmp.toDataURL('image/png');
     }
 };
- 
-// refactor: optimize internal handler
+
