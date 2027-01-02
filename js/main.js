@@ -78,3 +78,4 @@ document.addEventListener('DOMContentLoaded', () => {
  
  
 
+// note: verified compatibility check
