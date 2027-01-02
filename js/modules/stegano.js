@@ -165,4 +165,5 @@ const steganoModule = {
         document.getElementById('stegano-input').value = '';
     }
 };
-
+ 
+// sync: update state checkpoint
